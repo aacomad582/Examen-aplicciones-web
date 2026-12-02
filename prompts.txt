@@ -1,0 +1,8 @@
+GitHub: https://aacomad582.github.io/Examen-aplicciones-web/
+Ponme colores para la web amarillo y azules, como el Cádiz
+Como hago un menu a la izquierda que tenga un efecto hover como por ejemplo que el enlace se mueva un poco a la derecha y cambie de color.
+Añade una sombra suave a las 3 cajas y bordes redondeados.
+Explícame con palabras sencillas cómo funciona una flexbox en el css
+Explícame paso a paso cómo subir mi proyecto a GitHub Pages desde VS Code.
+Explícame cómo funciona el @media (max-width: 700px)
+enlace conversación IA: https://claude.ai/share/081afd56-4652-496d-acf8-8571de687cdf
