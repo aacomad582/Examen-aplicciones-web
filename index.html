@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- Para que la web se vea bien en móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carnaval de Cádiz</title>
+    <!-- Enlace a la hoja de estilos -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <!-- Cabecera fija con el nombre -->
+    <header>
+        <h1>Examen Aplicaciones web de Adrian Acosta</h1>
+    </header>
+
+    <!-- Contenedor general: menú a la izquierda y cajas a la derecha -->
+    <div class="contenedor">
+
+                <!-- MENÚ IZQUIERDO con enlaces -->
+        <nav>
+            <h2>Enlaces</h2>
+            <ul>
+                <li><a href="index.html">Carnaval de Cádiz</a></li>
+                <li><a href="https://www.google.com" target="_blank">Google</a></li>
+                <li><a href="https://drive.google.com/drive/folders/1M6Zi-78bKTzJrg2mKJ2KGr9UpjNkxAj7?usp=drive_link" target="_blank">Google Drive de Adrian Acosta</a></li>
+                <li><a href="agrupaciones.html">Agrupaciones (2ª web)</a></li>
+            </ul>
+        </nav>
+
+        <!--3 cajas en horizontal -->
+        <main>
+
+            <!-- CAJA 1: texto -->
+            <section class="caja">
+                <h2>Origen e historia</h2>
+                <div class="contenido">
+                    <p>El Carnaval de Cádiz es una de las fiestas más famosas de España. Se celebra en febrero y destaca por el humor..</p>
+                    <p>Hay chirigotas, comparsas, coros y mucho más.</p>
+                </div>
+                <div class="pie-caja">Pie de tabla</div>
+            </section>
+
+            <!-- CAJA 2: imagen centrada y ajustada -->
+            <section class="caja">
+                <h2>Gran Teatro Falla</h2>
+                <div class="contenido centrado">
+                    <img src="img/Gran_Teatro_Falla.jpg" alt="Gran Teatro Falla de Cádiz">
+                </div>
+                <div class="pie-caja">Teatro Falla</div>
+            </section>
+
+            <!-- CAJA 3: tabla de 5 columnas y fila combinada -->
+            <section class="caja">
+                <h2>Tablas</h2>
+                <div class="contenido centrado">
+                    <table>
+                        <tr>
+                            <th>Lunes</th><th>Martes</th><th>Miércoles</th><th>Jueves</th><th>Viernes</th>
+                        </tr>
+                        <tr>
+                            <td>Coros</td><td>Comparsas</td><td>Chirigotas</td><td>Cuartetos</td><td>Final</td>
+                        </tr>
+                        <tr>
+                            <td>20:00</td><td>20:30</td><td>20:30</td><td>21:00</td><td>22:00</td>
+                        </tr>
+                        <!-- 4ª fila: una celda que ocupa las 5 columnas -->
+                        <tr>
+                            <td colspan="5" class="pie-tabla">Pie de tabla combinado</td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="pie-caja">Pie de tabla 3</div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- PIE FIJO con gradiente -->
+    <footer>
+        <p>Pie fijo con gradiente</p>
+    </footer>
+
+</body>
+</html>
